@@ -1,0 +1,8 @@
+{
+  "name": "[Visual Trial] Flint Launcher",
+  "description": "A browser-based preview of a Minecraft launcher interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
